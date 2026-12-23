@@ -1,8 +1,10 @@
 # 漫威争锋表情包
 
-**[点这里下载全部 41 张表情包（ZIP）](https://github.com/OcDavid163/MR_Emoji_DARLIE/archive/refs/heads/main.zip)**
+**[点这里下载全部 57 张表情包（ZIP）](https://github.com/OcDavid163/MR_Emoji_DARLIE/archive/refs/heads/main.zip)**
 
-不用注册 GitHub 账号。图片都是 1024 × 1024 的 PNG，分为 [配字版（16 张）](./英雄配字/) 和 [无字版（25 张）](./英雄无字/)。死侍的 9 张都在无字版里。
+不用注册 GitHub 账号。图片都是 1024 × 1024 的 PNG，分为 [配字版（24 张）](./英雄配字/) 和 [无字版（33 张）](./英雄无字/)。死侍的 9 张都在无字版里。
+
+**第三辑**新增蜘蛛侠、毒液、洛基和月光骑士，每位英雄各有两款。配字版编号为 17–24，无字版编号为 26–33。
 
 ## 下载整套
 
